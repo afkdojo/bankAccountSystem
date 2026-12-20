@@ -1,6 +1,6 @@
 # Bank Account System
 
-[![Hits](https://hits.sh/github.com/vmsaif/bankAccountSystem.svg?label=Visits&color=100b75)](https://hits.sh/github.com/vmsaif/bankAccountSystem/)
+[![Hits](https://hits.sh/github.com/afkdojo/bankAccountSystem.svg?label=Visits&color=100b75)](https://hits.sh/github.com/afkdojo/bankAccountSystem/)
 
 This Java program simulates the operations of a bank by reading and processing instructions from a text file. Designed with object-oriented principles, the system is modular, maintainable, and showcases effective use of polymorphism in managing bank clients and accounts.
 
